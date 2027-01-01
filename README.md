@@ -23,7 +23,7 @@ This project builds it in about a minute, proves the two match, and doesn't let 
 
 ## How I know it's accurate
 
-- **Every IO has an answer key.** The sample IOs are fictional, and each one comes with the values a careful trafficker would key. Across the four samples (clean, a cost that doesn't add up, geo buried in the notes, mixed date formats), Claude read 210 of 210 fields correctly.
+- **Every IO has an answer key.** The sample IOs are fictional, and each one comes with the values a careful trafficker would key. Across the four samples (clean, a cost that doesn't add up, geo buried in the notes, and a 20-line campaign with a city that could be several places), Claude read 360 of 360 fields correctly.
 - **The AI never does the math.** Costs, dates, totals and geos are checked by plain code, and anything that doesn't add up is held back for a person, not guessed.
 - **The build is checked against the platform itself.** After the build, the order is read back from Ad Manager and compared to the IO, field by field.
 - **The QA is tested on planted mistakes.** I had the tool generate 400 builds of the sample IOs against a simulated Ad Manager, each with zero to three typical keying mistakes planted (an extra zero, swapped rate digits, a wrong end date, a missed size, the wrong geo). Those mistakes should have produced 887 flags. QA raised all 887, and nothing on the correct lines.
